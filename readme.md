@@ -10,3 +10,4 @@ The language used is R, with Jupyter Notebook.
 
 Assignment - My solutions to the three assignments
 
+Project - My solutions to the final project
